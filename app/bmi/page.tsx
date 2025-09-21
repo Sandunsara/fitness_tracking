@@ -7,6 +7,7 @@ export default function BMICalculator() {
   const router = useRouter();
 
   // Preserve previous values if coming back from Meal Plan
+   // Preserve previous values if coming back from Meal Plan
   const [gender, setGender] = useState(searchParams.get("gender") || "male");
   const [age, setAge] = useState(Number(searchParams.get("age")) || 0);
   const [height, setHeight] = useState(Number(searchParams.get("height")) || 0);
